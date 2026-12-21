@@ -37,6 +37,7 @@ Authored once; Cursor reads `.cursor/rules/`, everything else reads `AGENTS.md`.
 - **[Graphify](https://graphify.net)** — an open-source knowledge-graph *skill* for AI coding assistants. Turns any folder of code, docs, papers, images, or video into a queryable graph.
 - **[Backlog.md](https://backlog.md)** — a git-native task/spec/review layer for human+AI collaboration. Tasks are plain markdown files in your repo (no database); an MCP server lets agents create, plan, and finalize work with review checkpoints before code exists.
 - **[RTK](https://github.com/rtk-ai/rtk)** — "Rust Token Killer," a CLI proxy that filters and compresses command output to cut LLM token usage by 60–90% on common dev commands.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 **Claude Code plugins** (each installed separately from `make setup`, and from each other — see [Claude Code plugins](#claude-code-plugins)):
 
